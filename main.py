@@ -187,7 +187,6 @@ class HospitalApp(QMainWindow):
         self.ui.lineEdit_5.setPlaceholderText("Ingrese DNI a buscar...")
         
     def setup_table(self):
-        """Configurar la tabla de resultados para que todo sea visible"""
         # Definir columnas SIN EMOJIS
         self.ui.tableWidget.setColumnCount(4)
         headers = ["Hospital", "Doctor", "Especialidad", "DNI"]
